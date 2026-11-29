@@ -3,7 +3,7 @@
 ## Overview
 
 
-### REF_OPTI_80V20A_GaN - This board has the PSOC™ Control C3M5 device, a debugger, UART, power stage and the passive components.     It is designed to demonstrate the capabilities of Infineon's GaN switches and PSOC™ Control C3M5      microcontroller for power control applications.     
+REF_OPTI_80V20A_GaN - This board has the PSOC™ Control C3M5 device, a debugger, UART, power stage and the passive components.     It is designed to demonstrate the capabilities of Infineon's GaN switches and PSOC™ Control C3M5      microcontroller for power control applications.     
 **Note:**
 Programming the MCU in this reference design requires installing 
 [SEGGER J-Link software](https://www.segger.com/downloads/jlink/#J-LinkSoftwareAndDocumentationPack)
@@ -59,7 +59,7 @@ Defines:
 * VDDA Voltage: 3300 mV
 * VDDD Voltage: 3300 mV
 
-See the [BSP Setttings][settings] for additional board specific configuration settings.
+See the [BSP Settings][settings] for additional board specific configuration settings.
 
 ## API Reference Manual
 

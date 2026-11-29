@@ -1,6 +1,6 @@
 ### REF_OPTI_80V20A_GaN BSP
 
-### REF_OPTI_80V20A_GaN - This board has the PSOC™ Control C3M5 device, a debugger, UART, power stage and the passive components.     It is designed to demonstrate the capabilities of Infineon's GaN switches and PSOC™ Control C3M5      microcontroller for power control applications.     
+REF_OPTI_80V20A_GaN - This board has the PSOC™ Control C3M5 device, a debugger, UART, power stage and the passive components.     It is designed to demonstrate the capabilities of Infineon's GaN switches and PSOC™ Control C3M5      microcontroller for power control applications.     
 **Note:**
 Programming the MCU in this reference design requires installing 
 [SEGGER J-Link software](https://www.segger.com/downloads/jlink/#J-LinkSoftwareAndDocumentationPack)
@@ -18,6 +18,8 @@ The REF_OPTI_80V20A_GaN library includes the following:
 * API documentation
 
 ### What Changed?
+#### v3.4.0
+* Update PSOC C3 BSP generation value to handle assets list in the library manager
 #### v3.3.0
 * Update BSP template to v1.12.0
 #### v3.2.0
